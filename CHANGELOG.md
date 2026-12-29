@@ -1,5 +1,7 @@
 # 版本记录 · Changelog
 
+**简体中文** | [English](CHANGELOG.en.md)
+
 ## v2.0.0 — 2026-12-29
 
 [发布页面](https://github.com/NewBad301/LineFocus/releases/tag/v2.0.0)

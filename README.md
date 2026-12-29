@@ -1,12 +1,12 @@
 # LineFocus · 逐行聚焦阅读器
 
+**简体中文** | [English](README.en.md)
+
 **一次，专注一行。**
 
 LineFocus 是面向密集文字阅读、纸质材料抄写和长文档阅读的轻量工具。它通过聚焦当前文字行、淡化周围内容，帮助读者减少串行、漏行和反复寻找阅读位置的麻烦。
 
 > 从一个真实的抄写问题出发：原文太密，视线在原文和纸张之间来回切换，很容易抄错行。等发现错误时，往往已经需要划掉或重抄。于是我做了一个可以逐行定位的小工具。
-
-A lightweight line-by-line reading aid for dense documents and transcription.
 
 ## 立即使用
 
@@ -79,7 +79,7 @@ A lightweight line-by-line reading aid for dense documents and transcription.
 
 - [浏览 / 提交问题](https://github.com/NewBad301/LineFocus/issues)
 - [提交功能建议](https://github.com/NewBad301/LineFocus/issues/new?template=feature_request.md)
-- [版本更新记录](CHANGELOG.md)
+- [中文版本更新记录](CHANGELOG.md) / [English changelog](CHANGELOG.en.md)
 
 反馈时请注明设备、浏览器、文档格式与复现步骤。请勿上传包含姓名、证件号、账号、个人文件或其他敏感信息的原始文档。
 
